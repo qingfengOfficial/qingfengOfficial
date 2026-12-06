@@ -22,14 +22,16 @@
 <table>
 <tr>
   <td align="center" width="50%" valign="top">
-    <strong>🧰 清风工具箱 · qingfeng-kit</strong><br/>
+    <strong>🧰 清风工具箱</strong><br/>
+    <code>qingfeng-kit</code><br/>
     <sub>Compose 原生 · 书源 / 音乐 / 桌面组件</sub><br/><br/>
     <code>v2.2</code><br/><br/>
     <a href="https://github.com/qingfengOfficial/qingfeng-kit"><b>仓库 →</b></a> ·
     <a href="https://github.com/qingfengOfficial/qingfeng-kit/releases"><b>下载 →</b></a>
   </td>
   <td align="center" width="50%" valign="top">
-    <strong>🔧 清风提权工具箱 · qingfeng-toolbox</strong><br/>
+    <strong>🔧 清风提权工具箱</strong><br/>
+    <code>qingfeng-toolbox</code><br/>
     <sub>Android 终端 / 抓包 / 提权辅助面板</sub><br/><br/>
     <code>v3.6.7</code><br/><br/>
     <a href="https://github.com/qingfengOfficial/qingfeng-toolbox"><b>仓库 →</b></a> ·
@@ -38,12 +40,12 @@
 </tr>
 <tr>
   <td align="center" colspan="2" valign="top">
-    <strong>☁️ 云枢网盘 · yunshu-drive</strong><br/>
+    <strong>☁️ 云枢网盘</strong><br/>
+    <code>yunshu-drive</code><br/>
     <sub>双版本私有云盘：账户空间版 + 公共投递版 · Node.js 零依赖 · WebDAV · Apache-2.0</sub><br/><br/>
     <code>v1.0.3</code><br/><br/>
     <a href="https://github.com/qingfengOfficial/yunshu-drive"><b>仓库 →</b></a> ·
-    <a href="https://github.com/qingfengOfficial/yunshu-drive/releases"><b>下载 →</b></a> ·
-    <a href="https://github.com/qingfengOfficial/yunshu-drive/releases/tag/v1.0.3"><b>v1.0.3 →</b></a>
+    <a href="https://github.com/qingfengOfficial/yunshu-drive/releases"><b>下载 →</b></a>
   </td>
 </tr>
 </table>

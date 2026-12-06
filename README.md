@@ -23,7 +23,7 @@
 <tr>
   <td align="center" width="50%" valign="top">
     <strong>🧰 清风工具箱 · qingfeng-kit</strong><br/>
-    <sub>Android 工具箱 · Compose 原生 · 书源 / 音乐 / 桌面组件</sub><br/><br/>
+    <sub>Compose 原生 · 书源 / 音乐 / 桌面组件</sub><br/><br/>
     <code>v2.2</code><br/><br/>
     <a href="https://github.com/qingfengOfficial/qingfeng-kit"><b>仓库 →</b></a> ·
     <a href="https://github.com/qingfengOfficial/qingfeng-kit/releases"><b>下载 →</b></a>
@@ -62,12 +62,11 @@
 
 </div>
 
-## 📈 仓库状态
+## 🧭 工作方式
 
-<p align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=qingfengOfficial&show_icons=true&theme=dark&bg_color=0d1117&title_color=4dd0e1&icon_color=00bcd4" alt="stats"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qingfengOfficial&layout=compact&theme=dark&bg_color=0d1117&title_color=4dd0e1" alt="top langs"/>
-</p>
+- 先跑通，再抽象；先可复现，再谈优雅。
+- 底层研究要落到能安装、能验证的产物，而不止停留在结论。
+- 工具优先离线、零依赖、可自托管，尽量把控制权留在用户手里。
 
 ---
 

@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h3 align="center">清风南辞 · Android 内核安全 / App 开发</h3>
+<h3 align="center">清风南辞 · Android 内核安全 / App 开发 / 自托管工具</h3>
 
 <p align="center">
   <img src="https://img.shields.io/github/v/release/qingfengOfficial/qingfeng-kit?style=flat-square&label=release&color=00bcd4" alt="latest release"/>
@@ -32,18 +32,29 @@
     <a href="https://github.com/qingfengOfficial/qingfeng-toolbox/releases"><b>下载 →</b></a>
   </td>
 </tr>
+<tr>
+  <td align="center" colspan="2">
+    <strong>☁️ 云枢网盘 · yunshu-drive</strong><br/><br/>
+    双版本私有云盘：账户空间版 + 公共投递版<br/>
+    Node.js 零依赖 · 搜索 3.1 · 个人主界面 · WebDAV<br/><br/>
+    <a href="https://github.com/qingfengOfficial/yunshu-drive"><b>仓库 →</b></a> ·
+    <a href="https://github.com/qingfengOfficial/yunshu-drive/releases"><b>下载 →</b></a> ·
+    <a href="https://github.com/qingfengOfficial/yunshu-drive/releases/tag/v1.0.1"><b>v1.0.1 →</b></a>
+  </td>
+</tr>
 </table>
 
 ## 🚀 正在做
 
 - **Android 内核安全研究**：KernelSU / GhostLock 相关提权链路（iQOO Z10 Turbo Pro · PD2322）
 - **清风工具箱迭代**：当前 v2.2 聚焦书源引擎（Legado 全源码移植）与音乐音源生态
+- **云枢网盘**：v1.0.1 双版本私有云盘，正在完善搜索 3.1、个人主界面与移动端体验
 
 ## 🛠 技术栈
 
 <div align="center">
 
-`Kotlin` · `Jetpack Compose` · `Material 3` · `Room` · `Glance(桌面组件)` · `QuickJS(脚本引擎)` · `Legado 书源引擎` · `ffmpeg-kit` · `PDFBox` · `OkHttp`
+`Kotlin` · `Jetpack Compose` · `Material 3` · `Room` · `Glance(桌面组件)` · `QuickJS(脚本引擎)` · `Legado 书源引擎` · `ffmpeg-kit` · `PDFBox` · `OkHttp` · `Node.js` · `Vanilla JS` · `WebDAV`
 
 </div>
 

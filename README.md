@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/v/release/qingfengOfficial/qingfeng-kit?style=flat-square&label=release&color=00bcd4" alt="latest release"/>
   <img src="https://img.shields.io/github/downloads/qingfengOfficial/qingfeng-kit/total?style=flat-square&label=downloads&color=4dd0e1" alt="downloads"/>
-  <img src="https://img.shields.io/github/languages/top/qingfengOfficial/qingfeng-kit?style=flat-square&label=top%20language&color=26a69a" alt="top language"/>
+  <img src="https://img.shields.io/badge/Android-Kotlin%20%C2%B7%20Compose-3ddc84?style=flat-square&logo=android&logoColor=white" alt="Android Kotlin Compose"/>
   <img src="https://img.shields.io/badge/-Android%20Kernel%20Research-0d1117?style=flat-square&labelColor=00bcd4" alt="kernel research"/>
 </p>
 

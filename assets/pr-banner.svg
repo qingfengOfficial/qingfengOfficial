@@ -51,12 +51,12 @@
   <text x="230" y="106" font-family="'Courier New', monospace" font-size="12" fill="#4dd0e1" letter-spacing="3">PROFILE / 2027</text>
   <text x="226" y="172" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="54" font-weight="700" fill="#f4fbfd">清风南辞</text>
   <text x="230" y="207" font-family="'Courier New', monospace" font-size="18" fill="#80deea" letter-spacing="9">QINGFENG</text>
-  <text x="230" y="244" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="15" fill="#a8c7cf">Android Kernel Security · Native App · Self-hosted Tools</text>
-  <text x="230" y="270" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="14" fill="#6f9baa">把底层研究，做成能直接用的产品。</text>
+  <text x="230" y="244" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="15" fill="#a8c7cf">Kotlin · Compose 原生应用 · 自托管工具</text>
+  <text x="230" y="270" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="14" fill="#6f9baa">把技术做成能直接用的产品。</text>
 
   <!-- chips -->
   <rect x="66" y="310" width="88" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
-  <text x="110" y="329" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#9be7f2">KERNEL</text>
+  <text x="110" y="329" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#9be7f2">ANDROID</text>
   <rect x="164" y="310" width="88" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
   <text x="208" y="329" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#9be7f2">KOTLIN</text>
   <rect x="262" y="310" width="98" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
@@ -98,6 +98,6 @@
   <text x="684" y="334" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#8fb6c2">开源行星物理引擎 · TypeScript / N-body / WebGL</text>
 
   <!-- footer -->
-  <text x="64" y="390" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#4c6f7c">Debug 于昼 · Reverse 于夜 · 风起内核深处</text>
+  <text x="64" y="390" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#4c6f7c">Debug 于昼 · Build 于夜 · 风起清风处</text>
   <text x="1136" y="390" text-anchor="end" font-family="'Courier New', monospace" font-size="11" fill="#35606e">github.com/qingfengOfficial</text>
 </svg>

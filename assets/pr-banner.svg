@@ -1,80 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Qingfeng profile banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="清风南辞 · QINGFENG GitHub profile banner">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070c12"/>
-      <stop offset="0.55" stop-color="#0a1620"/>
-      <stop offset="1" stop-color="#07131c"/>
+      <stop offset="0" stop-color="#060b11"/>
+      <stop offset="0.52" stop-color="#0a1822"/>
+      <stop offset="1" stop-color="#07131b"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#4dd0e1"/>
-      <stop offset="1" stop-color="#00a8c6"/>
+      <stop offset="0.55" stop-color="#00bcd4"/>
+      <stop offset="1" stop-color="#1a5f73"/>
     </linearGradient>
     <linearGradient id="seal" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#0f2b35"/>
-      <stop offset="1" stop-color="#0a1b24"/>
+      <stop offset="0" stop-color="#113441"/>
+      <stop offset="1" stop-color="#091a23"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d2230" stop-opacity="0.94"/>
+      <stop offset="1" stop-color="#08151e" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="rowline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2c7f91" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2c7f91" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#2c6b7a" stroke-width="1" opacity="0.18"/>
+      <path d="M32 0H0V32" fill="none" stroke="#2c6b7a" stroke-width="1" opacity="0.15"/>
     </pattern>
-    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
-      <stop offset="0" stop-color="#00bcd4" stop-opacity="0.16"/>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00bcd4" stop-opacity="0.18"/>
       <stop offset="1" stop-color="#00bcd4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#1e88e5" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#1e88e5" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect width="1200" height="400" fill="url(#bg)"/>
-  <rect width="1200" height="400" fill="url(#grid)"/>
-  <circle cx="960" cy="130" r="250" fill="url(#glow)"/>
-  <rect x="0" y="0" width="1200" height="5" fill="url(#accent)"/>
+  <!-- backdrop -->
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <circle cx="980" cy="120" r="300" fill="url(#glowA)"/>
+  <circle cx="90" cy="380" r="240" fill="url(#glowB)"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
 
   <!-- identity -->
-  <rect x="64" y="74" width="136" height="136" rx="30" fill="url(#seal)" stroke="#2c7f91" stroke-width="1.5"/>
-  <rect x="74" y="84" width="116" height="116" rx="22" fill="none" stroke="#4dd0e1" stroke-opacity="0.24"/>
-  <text x="132" y="162" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" fill="#ffffff" letter-spacing="-3">QF</text>
-  <circle cx="184" cy="98" r="5" fill="#ff6b5e"/>
-  <text x="232" y="106" font-family="'Courier New', monospace" font-size="12" fill="#4dd0e1" letter-spacing="3">PROFILE / 2026</text>
-  <text x="228" y="172" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="52" font-weight="700" fill="#f4fbfd">清风南辞</text>
-  <text x="232" y="207" font-family="'Courier New', monospace" font-size="18" fill="#80deea" letter-spacing="9">QINGFENG</text>
-  <text x="232" y="246" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#a8c7cf">Android Kernel Security / App Development</text>
-  <text x="232" y="272" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#a8c7cf">Self-hosted Tools</text>
+  <rect x="64" y="86" width="132" height="132" rx="28" fill="url(#seal)" stroke="#2c7f91" stroke-width="1.5"/>
+  <rect x="74" y="96" width="112" height="112" rx="21" fill="none" stroke="#4dd0e1" stroke-opacity="0.24"/>
+  <text x="130" y="166" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#ffffff" letter-spacing="-3">QF</text>
+  <circle cx="180" cy="102" r="5" fill="#ff6b5e"/>
+
+  <text x="230" y="106" font-family="'Courier New', monospace" font-size="12" fill="#4dd0e1" letter-spacing="3">PROFILE / 2027</text>
+  <text x="226" y="172" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="54" font-weight="700" fill="#f4fbfd">清风南辞</text>
+  <text x="230" y="207" font-family="'Courier New', monospace" font-size="18" fill="#80deea" letter-spacing="9">QINGFENG</text>
+  <text x="230" y="244" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="15" fill="#a8c7cf">Android Kernel Security · Native App · Self-hosted Tools</text>
+  <text x="230" y="270" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="14" fill="#6f9baa">把底层研究，做成能直接用的产品。</text>
 
   <!-- chips -->
-  <rect x="66" y="292" width="86" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
-  <text x="109" y="311" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#80deea">KERNEL</text>
-  <rect x="160" y="292" width="94" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
-  <text x="207" y="311" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#80deea">COMPOSE</text>
-  <rect x="262" y="292" width="84" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
-  <text x="304" y="311" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#80deea">NODE.JS</text>
-  <text x="66" y="358" font-family="'Courier New', monospace" font-size="11" fill="#527887" letter-spacing="2">BUILD · BREAK · UNDERSTAND</text>
-  <line x1="66" y1="372" x2="312" y2="372" stroke="#1b3a45" stroke-width="1"/>
+  <rect x="66" y="310" width="88" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="110" y="329" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#9be7f2">KERNEL</text>
+  <rect x="164" y="310" width="88" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="208" y="329" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#9be7f2">KOTLIN</text>
+  <rect x="262" y="310" width="98" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="311" y="329" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#9be7f2">COMPOSE</text>
+  <rect x="370" y="310" width="92" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="416" y="329" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#9be7f2">NODE.JS</text>
+  <rect x="472" y="310" width="92" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="518" y="329" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#9be7f2">WEBDAV</text>
 
-  <!-- projects panel -->
-  <rect x="690" y="54" width="446" height="292" rx="22" fill="#09151e" stroke="#173b49"/>
-  <circle cx="714" cy="78" r="4" fill="#ff6b5e" opacity="0.85"/>
-  <circle cx="728" cy="78" r="4" fill="#f4c95d" opacity="0.85"/>
-  <circle cx="742" cy="78" r="4" fill="#69d6a3" opacity="0.85"/>
-  <text x="760" y="83" font-family="'Courier New', monospace" font-size="11" fill="#527887" letter-spacing="2">PROJECTS / 03</text>
-  <line x1="714" y1="100" x2="1112" y2="100" stroke="#173b49"/>
+  <!-- project deck -->
+  <rect x="650" y="58" width="486" height="304" rx="20" fill="url(#deck)" stroke="#235162" stroke-width="1.2"/>
+  <circle cx="674" cy="82" r="4" fill="#ff6b5e"/>
+  <circle cx="690" cy="82" r="4" fill="#ffc857"/>
+  <circle cx="706" cy="82" r="4" fill="#4dd0e1"/>
+  <text x="724" y="86" font-family="'Courier New', monospace" font-size="12" fill="#6f9baa">~/qingfeng · now</text>
+  <line x1="650" y1="100" x2="1136" y2="100" stroke="#1b3f4d" stroke-width="1"/>
 
-  <text x="714" y="128" font-family="'Courier New', monospace" font-size="10" fill="#4dd0e1">01</text>
-  <text x="744" y="129" font-family="'Courier New', monospace" font-size="16" fill="#f4fbfd">qingfeng-kit</text>
-  <text x="744" y="149" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#7f9aa5">Android 工具箱 · Compose · 书源 / 音乐 / 桌面组件</text>
-  <text x="1112" y="129" text-anchor="end" font-family="'Courier New', monospace" font-size="10" fill="#4dd0e1">v2.2</text>
+  <!-- row 1 -->
+  <rect x="668" y="118" width="3" height="56" rx="1.5" fill="#4dd0e1"/>
+  <text x="684" y="140" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#f0fbff">qingfeng-kit</text>
+  <rect x="1038" y="122" width="74" height="24" rx="12" fill="#0f3340" stroke="#2c7f91"/>
+  <text x="1075" y="138" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#80deea">v2.6</text>
+  <text x="684" y="162" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#8fb6c2">Android 工具箱 · Kotlin / Compose · 七图层天气地图</text>
 
-  <line x1="714" y1="166" x2="1112" y2="166" stroke="#122c37"/>
-  <text x="714" y="194" font-family="'Courier New', monospace" font-size="10" fill="#4dd0e1">02</text>
-  <text x="744" y="195" font-family="'Courier New', monospace" font-size="16" fill="#f4fbfd">qingfeng-toolbox</text>
-  <text x="744" y="215" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#7f9aa5">Android 终端 / 抓包 / 提权辅助面板</text>
-  <text x="1112" y="195" text-anchor="end" font-family="'Courier New', monospace" font-size="10" fill="#4dd0e1">v3.6.7</text>
+  <!-- row 2 -->
+  <line x1="684" y1="190" x2="1110" y2="190" stroke="url(#rowline)" stroke-width="1"/>
+  <rect x="668" y="204" width="3" height="56" rx="1.5" fill="#4dd0e1"/>
+  <text x="684" y="226" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#f0fbff">yunshu-cloud-drive</text>
+  <rect x="1038" y="208" width="74" height="24" rx="12" fill="#0f3340" stroke="#2c7f91"/>
+  <text x="1075" y="224" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#80deea">v2.5.0</text>
+  <text x="684" y="248" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#8fb6c2">自托管私有云盘 · Node.js / WebDAV / MCP / PWA</text>
 
-  <line x1="714" y1="232" x2="1112" y2="232" stroke="#122c37"/>
-  <text x="714" y="260" font-family="'Courier New', monospace" font-size="10" fill="#4dd0e1">03</text>
-  <text x="744" y="261" font-family="'Courier New', monospace" font-size="16" fill="#f4fbfd">yunshu-drive</text>
-  <text x="744" y="281" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#7f9aa5">双版本私有云盘 · Node.js 零依赖 · WebDAV</text>
-  <text x="1112" y="261" text-anchor="end" font-family="'Courier New', monospace" font-size="10" fill="#4dd0e1">v1.0.3</text>
+  <!-- row 3 -->
+  <line x1="684" y1="276" x2="1110" y2="276" stroke="url(#rowline)" stroke-width="1"/>
+  <rect x="668" y="290" width="3" height="56" rx="1.5" fill="#4dd0e1"/>
+  <text x="684" y="312" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#f0fbff">planetary-physics-engine</text>
+  <rect x="1038" y="294" width="74" height="24" rx="12" fill="#0f3340" stroke="#2c7f91"/>
+  <text x="1075" y="310" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#80deea">v3.69</text>
+  <text x="684" y="334" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#8fb6c2">开源行星物理引擎 · TypeScript / N-body / WebGL</text>
 
-  <line x1="714" y1="300" x2="1112" y2="300" stroke="#173b49"/>
-  <text x="714" y="324" font-family="'Courier New', monospace" font-size="10" fill="#527887">STATUS</text>
-  <text x="770" y="324" font-family="'Courier New', monospace" font-size="10" fill="#69d6a3">● BUILDING IN PUBLIC</text>
-  <text x="1112" y="324" text-anchor="end" font-family="'Courier New', monospace" font-size="10" fill="#527887">CN / UTC+8</text>
+  <!-- footer -->
+  <text x="64" y="390" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#4c6f7c">Debug 于昼 · Reverse 于夜 · 风起内核深处</text>
+  <text x="1136" y="390" text-anchor="end" font-family="'Courier New', monospace" font-size="11" fill="#35606e">github.com/qingfengOfficial</text>
 </svg>

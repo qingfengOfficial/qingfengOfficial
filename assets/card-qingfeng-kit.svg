@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="清风工具箱 v2.6 项目卡片">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b11"/>
+      <stop offset="0.52" stop-color="#0a1822"/>
+      <stop offset="1" stop-color="#07131b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4dd0e1"/>
+      <stop offset="0.55" stop-color="#00bcd4"/>
+      <stop offset="1" stop-color="#1a5f73"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d2230" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#08151e" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="mapGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a2a3a"/>
+      <stop offset="0.55" stop-color="#0d3f4d"/>
+      <stop offset="1" stop-color="#12413a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#2c6b7a" stroke-width="1" opacity="0.15"/>
+    </pattern>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00bcd4" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#00bcd4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#1e88e5" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#1e88e5" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="mapClip"><rect x="738" y="86" width="284" height="180" rx="10"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <circle cx="1040" cy="150" r="260" fill="url(#glowA)"/>
+  <circle cx="80" cy="300" r="210" fill="url(#glowB)"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+
+  <!-- left copy -->
+  <text x="64" y="70" font-family="'Courier New', monospace" font-size="12" fill="#4dd0e1" letter-spacing="3">01 / ANDROID TOOLBOX</text>
+  <text x="62" y="124" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="44" font-weight="700" fill="#f4fbfd">清风工具箱</text>
+  <rect x="296" y="92" width="74" height="28" rx="14" fill="#0f3340" stroke="#2c7f91"/>
+  <text x="333" y="111" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" fill="#80deea">v2.6</text>
+  <text x="64" y="160" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="14" fill="#a8c7cf">Kotlin · Compose · Material 3 · 100+ 工具</text>
+
+  <rect x="64" y="186" width="132" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="130" y="204" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#bfeaf3">七图层天气地图</text>
+  <rect x="206" y="186" width="122" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="267" y="204" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#bfeaf3">四套音乐主题</text>
+  <rect x="338" y="186" width="104" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="390" y="204" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#bfeaf3">局域网快传</text>
+
+  <text x="64" y="256" font-family="'Courier New', monospace" font-size="12" fill="#6f9baa">Android 10+ · arm64-v8a · Release APK ~270 MB</text>
+  <text x="64" y="298" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#4c6f7c">Debug 于昼 · Build 于夜 · 风起清风处</text>
+  <text x="1136" y="298" text-anchor="end" font-family="'Courier New', monospace" font-size="11" fill="#35606e">github.com/qingfengOfficial</text>
+
+  <!-- app window -->
+  <rect x="676" y="38" width="460" height="242" rx="18" fill="url(#deck)" stroke="#235162" stroke-width="1.2"/>
+  <circle cx="700" cy="60" r="4" fill="#ff6b5e"/>
+  <circle cx="716" cy="60" r="4" fill="#ffc857"/>
+  <circle cx="732" cy="60" r="4" fill="#4dd0e1"/>
+  <text x="750" y="64" font-family="'Courier New', monospace" font-size="11" fill="#6f9baa">qingfeng-kit · v2.6</text>
+  <line x1="676" y1="78" x2="1136" y2="78" stroke="#1b3f4d"/>
+
+  <!-- sidebar -->
+  <rect x="688" y="90" width="40" height="176" rx="10" fill="#0a1b26" stroke="#1b3f4d"/>
+  <rect x="698" y="102" width="20" height="20" rx="6" fill="#0f3340" stroke="#4dd0e1"/>
+  <circle cx="708" cy="112" r="4" fill="#4dd0e1"/>
+  <rect x="701" y="136" width="14" height="14" rx="4" fill="#1b3f4d"/>
+  <rect x="701" y="162" width="14" height="14" rx="4" fill="#1b3f4d"/>
+  <rect x="701" y="188" width="14" height="14" rx="4" fill="#1b3f4d"/>
+  <rect x="701" y="214" width="14" height="14" rx="4" fill="#1b3f4d"/>
+  <rect x="701" y="240" width="14" height="14" rx="4" fill="#1b3f4d"/>
+
+  <!-- weather map -->
+  <rect x="738" y="86" width="284" height="180" rx="10" fill="url(#mapGrad)" stroke="#1b4a58"/>
+  <g clip-path="url(#mapClip)">
+    <path d="M730 128 C800 96 860 128 924 112 S1010 84 1040 100" fill="none" stroke="#8be9f5" stroke-width="1.5" opacity="0.55"/>
+    <path d="M730 158 C800 126 864 160 928 142 S1012 116 1040 132" fill="none" stroke="#8be9f5" stroke-width="1.5" opacity="0.62"/>
+    <path d="M730 190 C800 158 864 194 928 174 S1012 148 1040 166" fill="none" stroke="#b4f2fb" stroke-width="1.8" opacity="0.72"/>
+    <path d="M730 222 C800 190 866 226 930 206 S1012 180 1040 198" fill="none" stroke="#8be9f5" stroke-width="1.5" opacity="0.55"/>
+    <path d="M730 252 C800 224 866 256 930 238 S1010 214 1040 232" fill="none" stroke="#8be9f5" stroke-width="1.2" opacity="0.38"/>
+    <path d="M780 86 C760 130 798 180 778 232 S772 260 780 270" fill="none" stroke="#6fd8e8" stroke-width="1.2" opacity="0.35"/>
+    <path d="M846 86 C824 132 866 190 840 242 S842 262 850 272" fill="none" stroke="#6fd8e8" stroke-width="1.2" opacity="0.3"/>
+    <path d="M914 86 C894 134 934 186 910 238 S910 260 918 272" fill="none" stroke="#6fd8e8" stroke-width="1.2" opacity="0.3"/>
+    <!-- wind streaks -->
+    <path d="M770 148 q22 -18 44 -2" fill="none" stroke="#d9fbff" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+    <path d="M760 208 q26 -20 52 -3" fill="none" stroke="#d9fbff" stroke-width="1.4" stroke-linecap="round" opacity="0.75"/>
+    <path d="M886 176 q24 -18 48 -2" fill="none" stroke="#d9fbff" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
+    <path d="M900 238 q24 -18 48 -2" fill="none" stroke="#d9fbff" stroke-width="1.4" stroke-linecap="round" opacity="0.6"/>
+    <path d="M954 112 q22 -16 44 -2" fill="none" stroke="#d9fbff" stroke-width="1.4" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="944" cy="206" r="3" fill="#d9fbff" opacity="0.8"/>
+    <circle cx="812" cy="128" r="3" fill="#d9fbff" opacity="0.8"/>
+  </g>
+  <!-- map labels -->
+  <rect x="748" y="96" width="80" height="22" rx="11" fill="#07131b" fill-opacity="0.8" stroke="#2c7f91"/>
+  <text x="788" y="111" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="11" fill="#bfeaf3">天气地图</text>
+  <rect x="940" y="96" width="72" height="22" rx="11" fill="#07131b" fill-opacity="0.8" stroke="#2c7f91"/>
+  <text x="976" y="111" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" fill="#80deea">1 hPa</text>
+  <!-- mini player -->
+  <rect x="748" y="226" width="158" height="28" rx="14" fill="#07131b" fill-opacity="0.86" stroke="#24505e"/>
+  <circle cx="764" cy="240" r="9" fill="#0f3340" stroke="#4dd0e1"/>
+  <path d="M761 235 L770 240 L761 245 Z" fill="#80deea"/>
+  <text x="780" y="244" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#bfeaf3">正在播放 · 清风</text>
+
+  <!-- layers -->
+  <rect x="1032" y="86" width="94" height="180" rx="10" fill="#0a1b26" stroke="#1b3f4d"/>
+  <rect x="1040" y="94" width="78" height="20" rx="10" fill="#0c202b" stroke="#1b3f4d"/>
+  <text x="1079" y="108" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#7fa9b7">降水</text>
+  <rect x="1040" y="116" width="78" height="20" rx="10" fill="#0c202b" stroke="#1b3f4d"/>
+  <text x="1079" y="130" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#7fa9b7">台风</text>
+  <rect x="1040" y="138" width="78" height="20" rx="10" fill="#0c202b" stroke="#1b3f4d"/>
+  <text x="1079" y="152" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#7fa9b7">温度</text>
+  <rect x="1040" y="160" width="78" height="20" rx="10" fill="#0f3340" stroke="#4dd0e1"/>
+  <text x="1079" y="174" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#d6fbff">气压</text>
+  <rect x="1040" y="182" width="78" height="20" rx="10" fill="#0c202b" stroke="#1b3f4d"/>
+  <text x="1079" y="196" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#7fa9b7">风场</text>
+  <rect x="1040" y="204" width="78" height="20" rx="10" fill="#0c202b" stroke="#1b3f4d"/>
+  <text x="1079" y="218" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#7fa9b7">湿度</text>
+  <rect x="1040" y="226" width="78" height="20" rx="10" fill="#0c202b" stroke="#1b3f4d"/>
+  <text x="1079" y="240" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#7fa9b7">云图</text>
+</svg>

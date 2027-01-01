@@ -4,9 +4,9 @@
   </a>
 </p>
 
-<h3 align="center">清风南辞 · Android 内核安全 / 原生应用 / 自托管工具</h3>
+<h3 align="center">清风南辞 · Kotlin / Compose 原生应用 / 自托管工具</h3>
 
-<p align="center">做底层研究，也把底层能力做成能直接用的产品。</p>
+<p align="center">把技术做成能直接用的产品。</p>
 
 <p align="center">
   <a href="https://github.com/qingfengOfficial/qingfeng-kit/releases/latest"><img src="https://img.shields.io/github/v/release/qingfengOfficial/qingfeng-kit?style=flat-square&label=qingfeng-kit&color=00bcd4" alt="qingfeng-kit release"/></a>
@@ -36,12 +36,11 @@
 
 ## 🧭 关于我
 
-专注 **Android 内核安全研究**、**Kotlin / Jetpack Compose 原生应用** 与 **零依赖自托管工具**。  
-习惯把底层能力做成可安装、可验证、可自托管的产品：一个装机即用的 Android 工具箱，一套 Node.js 单机可跑的私有云盘，以及一个零依赖的行星物理引擎。
+专注 **Kotlin / Jetpack Compose 原生应用**、**零依赖自托管工具** 与 **行星物理引擎**。  
+习惯把技术能力做成可安装、可验证、可自托管的产品：一个装机即用的 Android 工具箱，一套 Node.js 单机可跑的私有云盘，以及一个零依赖的行星物理引擎。
 
 | 方向 | 内容 |
 |------|------|
-| 🔐 内核与系统 | KernelSU / GhostLock 提权链路研究（iQOO Z10 Turbo Pro · PD2322） |
 | 📱 Android 应用 | Kotlin + Jetpack Compose + Material 3，原生实现、无 WebView 套壳 |
 | ☁️ 自托管工具 | Node.js 零依赖、单文件前端、WebDAV 2.0 / PWA / MCP |
 | 🪐 物理仿真 | TypeScript 单文件行星物理引擎：N 体引力、碰撞碎裂、潮汐、气候与恒星演化 |
@@ -169,15 +168,15 @@
 - **清风工具箱 v2.6** 已发布（2027-01-01）：全屏天气地图七图层、纯直连自动更新、音乐与影厅体验增强、工具与界面持续打磨。
 - **云枢网盘 v2.5.0 编排版** 维护中：主题工坊、搜索与调阅台 2.0、MCP 双向支持、WebDAV 2.0 与安全治理。
 - **行星物理引擎 v3.69.0** 持续迭代：对照参考引擎补齐碰撞、表面反应、碎裂等系统。
-- **Android 内核安全研究**：KernelSU / GhostLock 相关提权链路（iQOO Z10 Turbo Pro · PD2322），持续记录可复现结论。
+- **PocketNT · Adreno 825 GPU 工具链**：A825 渲染自测、Turnip 驱动日志测试与自动化构建。
 
 ## 🧭 工作方式
 
 - 先跑通，再抽象；先可复现，再谈优雅。
-- 底层研究要落到能安装、能验证的产物，而不止停留在结论。
+- 技术探索要落到能安装、能验证的产物，而不止停留在结论。
 - 工具优先离线、零依赖、可自托管，尽量把控制权留在用户手里。
 - 对外描述只写已实现能力与明确边界，不夸大、不编造。
 
 ---
 
-<h6 align="center">Debug 于昼 · Reverse 于夜 · 风起内核深处</h6>
+<h6 align="center">Debug 于昼 · Build 于夜 · 风起清风处</h6>

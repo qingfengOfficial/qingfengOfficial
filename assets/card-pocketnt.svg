@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="PocketNT Adreno 825 GPU 工具链卡片">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b11"/>
+      <stop offset="0.52" stop-color="#0a1822"/>
+      <stop offset="1" stop-color="#07131b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4dd0e1"/>
+      <stop offset="0.55" stop-color="#00bcd4"/>
+      <stop offset="1" stop-color="#1a5f73"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d2230" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#08151e" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#113441"/>
+      <stop offset="1" stop-color="#091a23"/>
+    </linearGradient>
+    <linearGradient id="barFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e9bb3"/>
+      <stop offset="1" stop-color="#4dd0e1"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#2c6b7a" stroke-width="1" opacity="0.15"/>
+    </pattern>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00bcd4" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#00bcd4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#1e88e5" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#1e88e5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <circle cx="1050" cy="140" r="260" fill="url(#glowA)"/>
+  <circle cx="80" cy="300" r="210" fill="url(#glowB)"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+
+  <!-- left copy -->
+  <text x="64" y="70" font-family="'Courier New', monospace" font-size="12" fill="#4dd0e1" letter-spacing="3">04 / GPU TOOLCHAIN</text>
+  <text x="62" y="124" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="44" font-weight="700" fill="#f4fbfd">PocketNT</text>
+  <rect x="300" y="92" width="76" height="28" rx="14" fill="#0f3340" stroke="#2c7f91"/>
+  <text x="338" y="111" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" fill="#80deea">A825</text>
+  <text x="64" y="160" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="14" fill="#a8c7cf">Adreno 825 · Turnip · D3D11 / Vulkan 工具链</text>
+
+  <rect x="64" y="186" width="96" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="112" y="204" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#bfeaf3">GPU 自测</text>
+  <rect x="170" y="186" width="96" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="218" y="204" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#bfeaf3">驱动日志</text>
+  <rect x="276" y="186" width="110" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="331" y="204" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#bfeaf3">Turnip 构建</text>
+  <rect x="396" y="186" width="96" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="444" y="204" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#bfeaf3">GPU 基准</text>
+
+  <text x="64" y="256" font-family="'Courier New', monospace" font-size="12" fill="#6f9baa">Windows ARM64 · Android ARM64 · iQOO Z10 Turbo Pro</text>
+  <text x="64" y="298" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#4c6f7c">从驱动日志到性能基线</text>
+  <text x="1136" y="298" text-anchor="end" font-family="'Courier New', monospace" font-size="11" fill="#35606e">github.com/qingfengOfficial</text>
+
+  <!-- window -->
+  <rect x="676" y="38" width="460" height="242" rx="18" fill="url(#deck)" stroke="#235162" stroke-width="1.2"/>
+  <circle cx="700" cy="60" r="4" fill="#ff6b5e"/>
+  <circle cx="716" cy="60" r="4" fill="#ffc857"/>
+  <circle cx="732" cy="60" r="4" fill="#4dd0e1"/>
+  <text x="750" y="64" font-family="'Courier New', monospace" font-size="11" fill="#6f9baa">pocketnt · gpu toolchain</text>
+  <line x1="676" y1="78" x2="1136" y2="78" stroke="#1b3f4d"/>
+
+  <!-- chip -->
+  <rect x="698" y="100" width="100" height="100" rx="16" fill="url(#chip)" stroke="#2c7f91" stroke-width="1.4"/>
+  <!-- pins top/bottom -->
+  <g stroke="#4dd0e1" stroke-width="2" stroke-linecap="round" opacity="0.65">
+    <line x1="716" y1="92" x2="716" y2="100"/><line x1="734" y1="92" x2="734" y2="100"/><line x1="752" y1="92" x2="752" y2="100"/><line x1="770" y1="92" x2="770" y2="100"/><line x1="786" y1="92" x2="786" y2="100"/>
+    <line x1="716" y1="200" x2="716" y2="208"/><line x1="734" y1="200" x2="734" y2="208"/><line x1="752" y1="200" x2="752" y2="208"/><line x1="770" y1="200" x2="770" y2="208"/><line x1="786" y1="200" x2="786" y2="208"/>
+    <line x1="690" y1="118" x2="698" y2="118"/><line x1="690" y1="136" x2="698" y2="136"/><line x1="690" y1="154" x2="698" y2="154"/><line x1="690" y1="172" x2="698" y2="172"/><line x1="690" y1="188" x2="698" y2="188"/>
+    <line x1="798" y1="118" x2="806" y2="118"/><line x1="798" y1="136" x2="806" y2="136"/><line x1="798" y1="154" x2="806" y2="154"/><line x1="798" y1="172" x2="806" y2="172"/><line x1="798" y1="188" x2="806" y2="188"/>
+  </g>
+  <rect x="708" y="110" width="80" height="80" rx="11" fill="none" stroke="#4dd0e1" stroke-opacity="0.22"/>
+  <text x="748" y="146" text-anchor="middle" font-family="'Courier New', monospace" font-size="24" font-weight="700" fill="#f4fbfd">A825</text>
+  <text x="748" y="166" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" fill="#80deea" letter-spacing="1">ADRENO</text>
+  <rect x="700" y="220" width="96" height="24" rx="12" fill="#07131b" stroke="#24505e"/>
+  <text x="748" y="236" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" fill="#80deea">Turnip · v27</text>
+
+  <!-- benchmark panel -->
+  <rect x="818" y="96" width="286" height="96" rx="10" fill="#0a1b26" stroke="#1b3f4d"/>
+  <text x="830" y="113" font-family="'Courier New', monospace" font-size="9" fill="#6f9baa">RENDER BENCHMARK</text>
+  <text x="830" y="132" font-family="'Courier New', monospace" font-size="8" fill="#8fb6c2">D3D11</text>
+  <rect x="872" y="125" width="182" height="8" rx="4" fill="#12303c"/>
+  <rect x="872" y="125" width="156" height="8" rx="4" fill="url(#barFill)"/>
+  <text x="1092" y="132" text-anchor="end" font-family="'Courier New', monospace" font-size="8" fill="#80deea">86%</text>
+  <text x="830" y="151" font-family="'Courier New', monospace" font-size="8" fill="#8fb6c2">VK</text>
+  <rect x="872" y="144" width="182" height="8" rx="4" fill="#12303c"/>
+  <rect x="872" y="144" width="122" height="8" rx="4" fill="url(#barFill)" opacity="0.8"/>
+  <text x="1092" y="151" text-anchor="end" font-family="'Courier New', monospace" font-size="8" fill="#80deea">67%</text>
+  <text x="830" y="170" font-family="'Courier New', monospace" font-size="8" fill="#8fb6c2">CPU</text>
+  <rect x="872" y="163" width="182" height="8" rx="4" fill="#12303c"/>
+  <rect x="872" y="163" width="92" height="8" rx="4" fill="#ffc857" opacity="0.8"/>
+  <text x="1092" y="170" text-anchor="end" font-family="'Courier New', monospace" font-size="8" fill="#ffd36b">51%</text>
+  <text x="830" y="184" font-family="'Courier New', monospace" font-size="8" fill="#6f9baa">frame time 12.4 ms · 60 fps</text>
+
+  <!-- terminal -->
+  <rect x="818" y="202" width="286" height="54" rx="10" fill="#07131b" stroke="#1b3f4d"/>
+  <text x="830" y="218" font-family="'Courier New', monospace" font-size="9" fill="#4dd0e1">$ gh run build turnip</text>
+  <text x="830" y="232" font-family="'Courier New', monospace" font-size="9" fill="#8fb6c2">build 27.0.0 · adr-tools package</text>
+  <text x="830" y="246" font-family="'Courier New', monospace" font-size="9" fill="#6f9baa">selftest ok · log capture ok · bench ok</text>
+</svg>

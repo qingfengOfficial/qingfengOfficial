@@ -80,6 +80,12 @@
 
 ## 清风工具箱 · qingfeng-kit
 
+<p align="center">
+  <a href="https://github.com/qingfengOfficial/qingfeng-kit/releases/latest">
+    <img src="assets/card-qingfeng-kit.svg" width="100%" alt="清风工具箱 v2.6 项目展示卡片"/>
+  </a>
+</p>
+
 > **一个 App 装下日常工具**：音乐、阅读、漫画、看图、加密、网盘、影视、云枢、快传、天气、红外、桌面组件。  
 > Kotlin + Jetpack Compose 原生实现，不依赖任何自有服务器。  
 > [发布与下载](https://github.com/qingfengOfficial/qingfeng-kit/releases/latest) · [v2.6 Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v2.6) · [源码仓库](https://github.com/qingfengOfficial/qingfeng-toolbox-app)
@@ -109,6 +115,12 @@
 
 ## 云枢网盘 · yunshu-cloud-drive
 
+<p align="center">
+  <a href="https://github.com/qingfengOfficial/yunshu-cloud-drive">
+    <img src="assets/card-yunshu.svg" width="100%" alt="云枢网盘 v2.5.0 项目展示卡片"/>
+  </a>
+</p>
+
 > **开源、零依赖、可自托管的私有云盘**：只需 Node.js ≥ 18，不需要数据库、Redis 或 `npm install`，不需要前端构建。  
 > [仓库](https://github.com/qingfengOfficial/yunshu-cloud-drive) · [v2.5.0 Release](https://github.com/qingfengOfficial/yunshu-cloud-drive/releases/tag/v2.5.0) · [官网宣传页](https://github.com/qingfengOfficial/yunshu-cloud-drive/blob/main/landing.html)
 
@@ -128,6 +140,12 @@
 
 ## 行星物理引擎 · planetary-physics-engine
 
+<p align="center">
+  <a href="https://github.com/qingfengOfficial/planetary-physics-engine/releases/latest">
+    <img src="assets/card-planetary.svg" width="100%" alt="行星物理引擎 v3.69.0 项目展示卡片"/>
+  </a>
+</p>
+
 > 开源行星物理引擎，参考宇宙沙盘类游戏引擎设计，单文件 JS、零依赖，可在浏览器与 Node.js 运行。  
 > [仓库](https://github.com/qingfengOfficial/planetary-physics-engine) · [v3.69.0 Release](https://github.com/qingfengOfficial/planetary-physics-engine/releases/tag/v3.69.0)
 
@@ -138,6 +156,12 @@
 ---
 
 ## PocketNT · Adreno 825 GPU 工具链
+
+<p align="center">
+  <a href="https://github.com/qingfengOfficial?tab=repositories">
+    <img src="assets/card-pocketnt.svg" width="100%" alt="PocketNT Adreno 825 GPU 工具链展示卡片"/>
+  </a>
+</p>
 
 - [a825-gpu-selftest](https://github.com/qingfengOfficial/a825-gpu-selftest)：A825 D3D11 GPU 渲染自测与日志记录器（Windows ARM64）
 - [a825-logtester](https://github.com/qingfengOfficial/a825-logtester)：iQOO Z10 Turbo Pro 的 A825 Turnip 驱动日志测试工具（Android ARM64）

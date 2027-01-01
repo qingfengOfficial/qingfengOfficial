@@ -94,7 +94,7 @@
   <rect x="668" y="290" width="3" height="56" rx="1.5" fill="#4dd0e1"/>
   <text x="684" y="312" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#f0fbff">planetary-physics-engine</text>
   <rect x="1038" y="294" width="74" height="24" rx="12" fill="#0f3340" stroke="#2c7f91"/>
-  <text x="1075" y="310" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#80deea">v3.69</text>
+  <text x="1075" y="310" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#80deea">v3.69.0</text>
   <text x="684" y="334" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#8fb6c2">开源行星物理引擎 · TypeScript / N-body / WebGL</text>
 
   <!-- footer -->

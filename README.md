@@ -109,7 +109,7 @@
 
 **下载**：Android 10+ · `arm64-v8a` 64 位 Release APK（约 270 MB）· [v2.6 Release](https://github.com/qingfengOfficial/qingfeng-kit/releases/tag/v2.6)。  
 **版本节奏**：v1.0 → v2.0 → v2.1 → v2.2 → v2.5 → **v2.6**（2027-01-01）。  
-**许可**：源码仓库 AGPL-3.0；发行页面与设计相关许可见 [qingfeng-kit](https://github.com/qingfengOfficial/qingfeng-kit/blob/main/LICENSE)。
+**许可**：GNU AGPL-3.0（[LICENSE](https://github.com/qingfengOfficial/qingfeng-kit/blob/main/LICENSE)），源码仓库与发行仓库一致；原有自定义限制性许可仅作历史归档。
 
 ---
 

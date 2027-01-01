@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="行星物理引擎 v3.69.0 项目卡片">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b11"/>
+      <stop offset="0.52" stop-color="#0a1822"/>
+      <stop offset="1" stop-color="#07131b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4dd0e1"/>
+      <stop offset="0.55" stop-color="#00bcd4"/>
+      <stop offset="1" stop-color="#1a5f73"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d2230" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#08151e" stop-opacity="0.96"/>
+    </linearGradient>
+    <radialGradient id="space" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#0b2233"/>
+      <stop offset="0.55" stop-color="#07131d"/>
+      <stop offset="1" stop-color="#040a10"/>
+    </radialGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff6d5"/>
+      <stop offset="0.45" stop-color="#ffd36b"/>
+      <stop offset="1" stop-color="#ff9d2e"/>
+    </radialGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffc857" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffc857" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="planet" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#a9f3ff"/>
+      <stop offset="0.5" stop-color="#35b7d6"/>
+      <stop offset="1" stop-color="#0f5675"/>
+    </radialGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00bcd4" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#00bcd4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#1e88e5" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#1e88e5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#2c6b7a" stroke-width="1" opacity="0.15"/>
+    </pattern>
+    <clipPath id="spaceClip"><rect x="688" y="88" width="426" height="178" rx="10"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <circle cx="1050" cy="140" r="260" fill="url(#glowA)"/>
+  <circle cx="80" cy="300" r="210" fill="url(#glowB)"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+
+  <!-- left copy -->
+  <text x="64" y="70" font-family="'Courier New', monospace" font-size="12" fill="#4dd0e1" letter-spacing="3">03 / PLANETARY PHYSICS</text>
+  <text x="62" y="124" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="44" font-weight="700" fill="#f4fbfd">行星物理引擎</text>
+  <rect x="342" y="92" width="96" height="28" rx="14" fill="#0f3340" stroke="#2c7f91"/>
+  <text x="390" y="111" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" fill="#80deea">v3.69.0</text>
+  <text x="64" y="160" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="14" fill="#a8c7cf">TypeScript · N-body · WebGL · 单文件 JS</text>
+
+  <rect x="64" y="186" width="86" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="107" y="204" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#bfeaf3">N 体引力</text>
+  <rect x="160" y="186" width="86" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="203" y="204" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#bfeaf3">碰撞碎裂</text>
+  <rect x="256" y="186" width="86" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="299" y="204" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#bfeaf3">潮汐气候</text>
+  <rect x="352" y="186" width="86" height="28" rx="14" fill="#0d2531" stroke="#24505e"/>
+  <text x="395" y="204" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#bfeaf3">恒星演化</text>
+
+  <text x="64" y="256" font-family="'Courier New', monospace" font-size="12" fill="#6f9baa">zero deps · browser / node · SHA-256 verified</text>
+  <text x="64" y="298" font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', Arial, sans-serif" font-size="12" fill="#4c6f7c">单个 JS 文件，就是一个行星系统</text>
+  <text x="1136" y="298" text-anchor="end" font-family="'Courier New', monospace" font-size="11" fill="#35606e">github.com/qingfengOfficial</text>
+
+  <!-- simulation window -->
+  <rect x="676" y="38" width="460" height="242" rx="18" fill="url(#deck)" stroke="#235162" stroke-width="1.2"/>
+  <circle cx="700" cy="60" r="4" fill="#ff6b5e"/>
+  <circle cx="716" cy="60" r="4" fill="#ffc857"/>
+  <circle cx="732" cy="60" r="4" fill="#4dd0e1"/>
+  <text x="750" y="64" font-family="'Courier New', monospace" font-size="11" fill="#6f9baa">planetary-physics-engine · live</text>
+  <line x1="676" y1="78" x2="1136" y2="78" stroke="#1b3f4d"/>
+
+  <rect x="688" y="88" width="426" height="178" rx="10" fill="url(#space)" stroke="#1b3f4d"/>
+  <g clip-path="url(#spaceClip)">
+    <!-- stars -->
+    <circle cx="712" cy="106" r="1.2" fill="#cfeef6" opacity="0.7"/>
+    <circle cx="746" cy="128" r="0.9" fill="#cfeef6" opacity="0.5"/>
+    <circle cx="780" cy="102" r="1.3" fill="#cfeef6" opacity="0.7"/>
+    <circle cx="822" cy="122" r="0.9" fill="#cfeef6" opacity="0.5"/>
+    <circle cx="860" cy="104" r="1.1" fill="#cfeef6" opacity="0.6"/>
+    <circle cx="1004" cy="102" r="1.1" fill="#cfeef6" opacity="0.65"/>
+    <circle cx="1064" cy="118" r="1.3" fill="#cfeef6" opacity="0.7"/>
+    <circle cx="1088" cy="162" r="0.9" fill="#cfeef6" opacity="0.5"/>
+    <circle cx="1046" cy="236" r="1.2" fill="#cfeef6" opacity="0.6"/>
+    <circle cx="982" cy="248" r="0.9" fill="#cfeef6" opacity="0.5"/>
+    <circle cx="760" cy="244" r="1.1" fill="#cfeef6" opacity="0.55"/>
+    <circle cx="720" cy="196" r="1.0" fill="#cfeef6" opacity="0.5"/>
+    <circle cx="806" cy="220" r="0.8" fill="#cfeef6" opacity="0.45"/>
+
+    <!-- orbital paths -->
+    <g transform="rotate(-16 886 176)">
+      <ellipse cx="886" cy="176" rx="168" ry="66" fill="none" stroke="#2c7f91" stroke-width="1.1" opacity="0.65"/>
+      <ellipse cx="886" cy="176" rx="122" ry="48" fill="none" stroke="#4dd0e1" stroke-width="1" stroke-dasharray="4 7" opacity="0.55"/>
+      <ellipse cx="886" cy="176" rx="76" ry="30" fill="none" stroke="#2c7f91" stroke-width="0.9" opacity="0.45"/>
+    </g>
+
+    <!-- sun -->
+    <circle cx="886" cy="176" r="62" fill="url(#sunGlow)"/>
+    <circle cx="886" cy="176" r="22" fill="url(#sun)"/>
+    <circle cx="886" cy="176" r="28" fill="none" stroke="#ffc857" stroke-opacity="0.28"/>
+
+    <!-- inner planet -->
+    <circle cx="956" cy="150" r="7" fill="#9fe8f4"/>
+    <circle cx="956" cy="150" r="11" fill="none" stroke="#4dd0e1" stroke-opacity="0.25"/>
+
+    <!-- outer ringed planet -->
+    <circle cx="748" cy="208" r="13" fill="url(#planet)"/>
+    <ellipse cx="748" cy="208" rx="23" ry="7" transform="rotate(-22 748 208)" fill="none" stroke="#80deea" stroke-width="2" opacity="0.8"/>
+    <circle cx="1064" cy="140" r="10" fill="#e8a05a"/>
+    <circle cx="1064" cy="140" r="15" fill="none" stroke="#ffc857" stroke-opacity="0.25"/>
+    <path d="M1018 128 C1036 124 1048 130 1052 136" fill="none" stroke="#ffd36b" stroke-width="1.2" opacity="0.5" stroke-dasharray="3 4"/>
+
+    <!-- HUD -->
+    <rect x="700" y="98" width="84" height="22" rx="11" fill="#07131b" fill-opacity="0.8" stroke="#2c7f91"/>
+    <text x="742" y="113" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" fill="#80deea">N-BODY · WEBGL</text>
+    <rect x="700" y="232" width="126" height="24" rx="12" fill="#07131b" fill-opacity="0.82" stroke="#24505e"/>
+    <text x="763" y="248" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" fill="#bfeaf3">60 FPS · dt 0.016</text>
+    <rect x="1030" y="232" width="72" height="24" rx="12" fill="#07131b" fill-opacity="0.82" stroke="#24505e"/>
+    <text x="1066" y="248" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" fill="#ffd36b">v3.69.0</text>
+  </g>
+</svg>

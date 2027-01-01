@@ -13,7 +13,9 @@
   <a href="https://github.com/qingfengOfficial/qingfeng-kit/releases"><img src="https://img.shields.io/github/downloads/qingfengOfficial/qingfeng-kit/total?style=flat-square&label=downloads&color=4dd0e1" alt="qingfeng-kit downloads"/></a>
   <img src="https://img.shields.io/github/stars/qingfengOfficial/qingfeng-kit?style=flat-square&label=stars&color=00bcd4" alt="qingfeng-kit stars"/>
   <a href="https://github.com/qingfengOfficial/yunshu-cloud-drive/releases/latest"><img src="https://img.shields.io/github/v/release/qingfengOfficial/yunshu-cloud-drive?style=flat-square&label=yunshu-cloud-drive&color=00bcd4" alt="yunshu-cloud-drive release"/></a>
+  <img src="https://img.shields.io/github/stars/qingfengOfficial/yunshu-cloud-drive?style=flat-square&label=stars&color=00bcd4" alt="yunshu-cloud-drive stars"/>
   <a href="https://github.com/qingfengOfficial/planetary-physics-engine/releases/latest"><img src="https://img.shields.io/github/v/release/qingfengOfficial/planetary-physics-engine?style=flat-square&label=planetary-engine&color=00bcd4" alt="planetary-physics-engine release"/></a>
+  <img src="https://img.shields.io/github/stars/qingfengOfficial/planetary-physics-engine?style=flat-square&label=stars&color=00bcd4" alt="planetary-physics-engine stars"/>
 </p>
 
 <p align="center">
@@ -55,6 +57,27 @@
 | [☁️ 云枢网盘](https://github.com/qingfengOfficial/yunshu-cloud-drive) | 开源零依赖自托管私有云盘 / 家庭 NAS / WebDAV / PWA / MCP | **`v2.5.0` 编排版**（2026-12-31） | Node.js ≥ 18 · 单文件前端 · WebDAV 2.0 · PWA |
 | [🪐 行星物理引擎](https://github.com/qingfengOfficial/planetary-physics-engine) | 开源行星物理引擎：N 体引力、碰撞、潮汐、气候、恒星演化 | **`v3.69.0`**（2027-01-01） | TypeScript · 单文件 JS · WebGL · 零依赖 |
 | [🧩 云端资源清单](https://github.com/qingfengOfficial/qingfeng-music-sources) | 清风工具箱云端音源 / 影视源清单与聚合脚本 | 持续更新 | JavaScript · Python |
+
+---
+
+## 📊 数据概览
+
+> 数据快照：**2027-01-02**（UTC+8）；实时数字以上方动态徽章与各仓库页面为准。
+
+| 指标 | 数值 |
+|------|------|
+| 公开仓库 | **12** |
+| 累计 Releases | **24**（主项目）· 26（含上游 fork） |
+| 累计下载 | **609**（主项目）· 650（含上游 fork） |
+| Stars | **5**（清风工具箱 3 · 云枢网盘 1 · 行星物理引擎 1） |
+| Followers | **3** |
+
+| 项目 | 最新版本 | Releases | 累计下载 | Stars | 最近更新 |
+|------|----------|---------:|---------:|------:|----------|
+| [清风工具箱 · qingfeng-kit](https://github.com/qingfengOfficial/qingfeng-kit) | `v2.6` | 6 | 518 | 3 | 2027-01-01 |
+| [云枢网盘 · yunshu-cloud-drive](https://github.com/qingfengOfficial/yunshu-cloud-drive) | `v2.5.0` | 12 | 42 | 1 | 2027-01-01 |
+| [行星物理引擎 · planetary-physics-engine](https://github.com/qingfengOfficial/planetary-physics-engine) | `v3.69.0` | 6 | 49 | 1 | 2027-01-01 |
+| [Turnip 驱动构建 · Banners-Turnip](https://github.com/qingfengOfficial/Banners-Turnip) | `v27.0.0-20270101` | 2 | 41 | 0 | 2027-01-01 |
 
 ---
 
@@ -123,7 +146,7 @@
 - [a825-logtester](https://github.com/qingfengOfficial/a825-logtester)：iQOO Z10 Turbo Pro 的 A825 Turnip 驱动日志测试工具（Android ARM64）
 - [aio-graphics-test-arm64](https://github.com/qingfengOfficial/aio-graphics-test-arm64)：AIO Graphics Test v2.5.1 原生 Windows ARM64 移植
 - [mangekyo-arm64](https://github.com/qingfengOfficial/mangekyo-arm64)：Mangekyo 跨 API GPU 基准 Windows ARM64 CLI 移植
-- [Banners-Turnip](https://github.com/qingfengOfficial/Banners-Turnip)：Adreno Turnip Vulkan 驱动自动化构建（上游 fork，适配 AdrenoTools）
+- [Banners-Turnip](https://github.com/qingfengOfficial/Banners-Turnip)：Adreno Turnip Vulkan 驱动自动化构建（上游 fork，适配 AdrenoTools，最新 `v27.0.0-20270101`）
 
 ---
 
@@ -140,6 +163,8 @@
 ---
 
 ## 📌 当前状态
+
+> 数据更新于 **2027-01-02**：公开仓库 12 · 累计 Releases 26 · 累计下载 650 · Stars 5。
 
 - **清风工具箱 v2.6** 已发布（2027-01-01）：全屏天气地图七图层、纯直连自动更新、音乐与影厅体验增强、工具与界面持续打磨。
 - **云枢网盘 v2.5.0 编排版** 维护中：主题工坊、搜索与调阅台 2.0、MCP 双向支持、WebDAV 2.0 与安全治理。
